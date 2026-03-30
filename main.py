@@ -8,4 +8,4 @@ if __name__ == "__main__":
     servicio = TareaServicio()
     # Instancia de la UI con inyección de dependencias
     app = TareaApp(root, servicio)
-    root.mainloop()
+    root.mainloop()  #fin
